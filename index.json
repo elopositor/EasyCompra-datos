@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T13:37:55+00:00",
+  "updated_at": "2026-12-22T20:45:49+00:00",
   "supermarkets": {
     "alimerka": {
       "file": "alimerka.json",
@@ -23,9 +23,9 @@
     },
     "mercadona": {
       "file": "mercadona.json",
-      "count": 2938,
+      "count": 2939,
       "fresh": true
     }
   },
-  "total": 9721
+  "total": 9722
 }
