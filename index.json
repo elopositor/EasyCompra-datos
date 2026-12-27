@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-26T12:35:23+00:00",
+  "updated_at": "2026-12-27T12:48:26+00:00",
   "supermarkets": {
     "alimerka": {
       "file": "alimerka.json",
-      "count": 4424,
+      "count": 4423,
       "fresh": true
     },
     "carrefour": {
@@ -23,9 +23,9 @@
     },
     "mercadona": {
       "file": "mercadona.json",
-      "count": 2940,
+      "count": 2936,
       "fresh": true
     }
   },
-  "total": 9802
+  "total": 9797
 }
